@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:1a1b27,50:6d28d9,100:bf91f3&text=EGGURTS&fontColor=ffffff&fontSize=72&fontAlign=50&fontAlignY=45&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:1a1b27,50:6d28d9,100:bf91f3&text=Emirhan%20G%C3%BCrta%C5%9F&fontColor=ffffff&fontSize=58&fontAlign=50&fontAlignY=45&animation=fadeIn" width="100%" />
 
 ```rust
 let eggurts = Developer {
