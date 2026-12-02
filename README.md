@@ -17,10 +17,10 @@ let eggurts = Developer {
 
 ### stats
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=eggurts&theme=tokyonight" height="165" />
-<img src="https://streak-stats.demolab.com?user=eggurts&hide_border=true&background=1a1b27&ring=bf91f3&fire=bf91f3&currStreakLabel=bf91f3&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" height="165" />
+<img src="./assets/stats.svg" height="165" />
+<img src="./assets/streak.svg" height="165" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=eggurts&theme=tokyonight" width="100%" />
+<img src="./assets/activity.svg" width="100%" />
 
 </div>
 
